@@ -31,19 +31,19 @@
 
 | เลือกโหมด | หน้าจอหลัก (กล้อง AR) |
 |:---:|:---:|
-| <img src="docs/images/01-mode-select.png" width="240"> | <img src="docs/images/02-main-screen.png" width="240"> |
+| <img src="images/01-mode-select.png" width="240"> | <img src="images/02-main-screen.png" width="240"> |
 
 ### ภาพท่าตัวอย่าง (View Example)
 
 | Mode 1: Set Point | Mode 2: Shooting Motion |
 |:---:|:---:|
-| <img src="docs/images/03-example-set-point.png" width="240"> | <img src="docs/images/04-example-shooting-motion.png" width="240"> |
+| <img src="images/03-example-set-point.png" width="240"> | <img src="images/04-example-shooting-motion.png" width="240"> |
 
 ### ผลลัพธ์การวิเคราะห์
 
 | ท่าดี (97%) | ท่าที่ต้องปรับ (53%) | จับท่าไม่ได้ |
 |:---:|:---:|:---:|
-| <img src="docs/images/05-result-good.png" width="240"> | <img src="docs/images/06-result-needs-improvement.png" width="240"> | <img src="docs/images/07-pose-not-clear.png" width="240"> |
+| <img src="images/05-result-good.png" width="240"> | <img src="images/06-result-needs-improvement.png" width="240"> | <img src="images/07-pose-not-clear.png" width="240"> |
 
 - **ท่าดี:** Elbow 99%, Shoulder 93%, Knee 100% แสดง "Great form! Keep it up."
 - **ท่าที่ต้องปรับ:** Elbow 22%, Shoulder 49%, Knee 98% แนะนำ "Try bending your elbow a bit more."
@@ -53,7 +53,7 @@
 
 ### Flow Chart
 
-<img src="docs/images/00-flowchart.png" width="600">
+<img src="images/00-flowchart.png" width="600">
 
 ---
 

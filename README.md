@@ -16,12 +16,44 @@
 - **ถ่ายภาพและวิเคราะห์ท่า** ผ่านกล้อง AR
 - **ตรวจจับจุดข้อต่อ 17 จุด** ด้วยโมเดล MoveNet Thunder
 - **คำนวณมุม** ศอก ไหล่ เข่า (ฝั่งขวา)
-- **ให้คะแนน** แยกรายข้อต่อและคะแนนรวม พร้อมไอคอน   
+- **ให้คะแนน** แยกรายข้อต่อและคะแนนรวม พร้อมไอคอน ✅ ⚠️ ❌
 - **คำแนะนำ** เช่น "Try bending your elbow a bit more."
 - **Skeleton Overlay** วาดจุดและเส้นโครงกระดูกทับบนภาพที่ถ่าย
 - **ปุ่ม View Example** ดูรูปท่าตัวอย่างของแต่ละโหมด
 - **สถิติรอบการใช้งาน** Best Score และประวัติคะแนน 5 ครั้งล่าสุด
 - **ปัดภาพทิ้ง** เพื่อกลับไปถ่ายใหม่
+
+---
+
+## ภาพตัวอย่างการใช้งาน
+
+### หน้าจอของแอป
+
+| เลือกโหมด | หน้าจอหลัก (กล้อง AR) |
+|:---:|:---:|
+| <img src="docs/images/01-mode-select.png" width="240"> | <img src="docs/images/02-main-screen.png" width="240"> |
+
+### ภาพท่าตัวอย่าง (View Example)
+
+| Mode 1: Set Point | Mode 2: Shooting Motion |
+|:---:|:---:|
+| <img src="docs/images/03-example-set-point.png" width="240"> | <img src="docs/images/04-example-shooting-motion.png" width="240"> |
+
+### ผลลัพธ์การวิเคราะห์
+
+| ท่าดี (97%) | ท่าที่ต้องปรับ (53%) | จับท่าไม่ได้ |
+|:---:|:---:|:---:|
+| <img src="docs/images/05-result-good.png" width="240"> | <img src="docs/images/06-result-needs-improvement.png" width="240"> | <img src="docs/images/07-pose-not-clear.png" width="240"> |
+
+- **ท่าดี:** Elbow 99%, Shoulder 93%, Knee 100% แสดง "Great form! Keep it up."
+- **ท่าที่ต้องปรับ:** Elbow 22%, Shoulder 49%, Knee 98% แนะนำ "Try bending your elbow a bit more."
+- **จับท่าไม่ได้:** ขึ้น "Pose not clear, Try again" เมื่อจุดข้อต่อมี confidence ต่ำ
+
+เส้นสีส้มคือฝั่งขวาที่ใช้คำนวณคะแนน ส่วนเส้นสีเขียวคือฝั่งซ้าย
+
+### Flow Chart
+
+<img src="docs/images/00-flowchart.png" width="600">
 
 ---
 
